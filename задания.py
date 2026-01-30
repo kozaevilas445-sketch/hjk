@@ -1,5 +1,5 @@
-num = int(input("введите число: "))
-if num > 0:
-    print("+")
+password = input("введите нужную строку: ")
+if password == "python123":
+    print("верно")
 else:
-    print("-")
+    print("ошибка")
