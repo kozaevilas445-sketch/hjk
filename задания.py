@@ -1,4 +1,4 @@
-num = int(input("введите число: "))
-while num < 100 :
-    num *= 2
-    print(num)
+num = int(input("Введите число: "))
+
+if not num:
+    print("это ноль")
