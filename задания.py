@@ -1,6 +1,5 @@
-num = int(input("введите первое число для сравнение: "))
-num2 = int(input("введите второе число для сравнения: "))
-if num > num2:
-    print("это число больше: ",num)
+num = int(input("введите число: "))
+if num > 0:
+    print("+")
 else:
-    print("это число больше: ",num2)
+    print("-")
