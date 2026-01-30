@@ -1,5 +1,4 @@
-password = input("введите нужную строку: ")
-if password == "python123":
-    print("верно")
-else:
-    print("ошибка")
+num = 1
+while num != 5:
+    num += 1
+    print(num)
