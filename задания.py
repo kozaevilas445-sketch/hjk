@@ -1,4 +1,4 @@
-num = 1
-while num != 5:
-    num += 1
-    print(num)
+num1 = int(input("введите первое число: "))
+num2 = int(input("введите второе число: "))
+otvet = num1 + num2
+print(f"сумма {num1} и {num2} равна {otvet}")
