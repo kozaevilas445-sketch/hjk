@@ -1,3 +1,4 @@
-num = int(input("введи число: "))
-if num >= 10 and num <= 20:
-    print("ваше число в диапазоне.")
+num = int(input("введите число: "))
+while num < 100 :
+    num *= 2
+    print(num)
