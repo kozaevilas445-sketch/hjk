@@ -1,5 +1,2 @@
-while True:
-    text = input()
-
-    if text == "стоп":
-        break
+num = int(input(""))
+print(f"{num * 10}")
