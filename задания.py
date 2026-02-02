@@ -1,4 +1,9 @@
-num = int(input("Введите число: "))
+for i in range(1, 11):
+    print(2 * i, end=" ")
 
-if not num:
-    print("это ноль")
+price = float(input("Введите сумму покупки: "))
+
+if price > 1000:
+    price *= 0.9
+    
+print(price)
