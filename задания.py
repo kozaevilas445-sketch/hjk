@@ -1,4 +1,5 @@
-a, b = map(int, input())
+N = int(input())
 
-if a > 0 and b > 0:
-    print(a * b)
+while N >= 0:
+    print(N, end=" ")
+    N -= 1
