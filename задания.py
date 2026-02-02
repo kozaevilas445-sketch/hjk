@@ -1,5 +1,3 @@
-N = int(input())
+a, b = map(float, input().split())
 
-while N >= 0:
-    print(N, end=" ")
-    N -= 1
+print((a + b) / 2)
