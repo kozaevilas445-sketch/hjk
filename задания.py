@@ -1,5 +1,7 @@
-num = int(input("введи число: "))
-if num % 3 == 0:
-    print("да")
-else:
-    print("нет")
+N = int(input())
+
+s = 0
+for i in range(1, N + 1):
+    s += i
+
+print(s)
