@@ -1,4 +1,6 @@
-word = input()
+a, b = map(int, input().split())
 
-if word.startswith("а"):
-    print("Начинается на А")
+if a > b:
+    print(a - b)
+else:
+    print(b - a)
