@@ -1,4 +1,6 @@
-word = input()
+n = int(input())
 
-if word.startswith("а"):
-    print("Начинается на А")
+if n == 7:
+    print("Счастливое число!")
+else:
+    print("Обычное число")
