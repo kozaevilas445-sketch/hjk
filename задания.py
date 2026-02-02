@@ -1,5 +1,2 @@
-num = int(input("введи число: "))
-if num % 2 == 0:
-    print("четное")
-else:
-    print("нечетное")
+name = "Alex"
+print(f"привет, {name}")
